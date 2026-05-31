@@ -1,0 +1,14 @@
+# Node Dependencies
+node-gateway/node_modules
+node-gateway/npm-debug.log
+
+# Python Environments & Cache
+python-worker/.venv
+python-worker/venv
+python-worker/__pycache__
+*.pyc
+
+# Environment Secrets & Git
+.env
+.git
+.gitignore
