@@ -5,6 +5,7 @@ const corsOptions = {
         // Allows server-to-server tools/Puter backend requests or your specific GitHub Pages site
         const allowedOrigins = [
             'http://localhost:3000', // For your local frontend testing
+            'http://localhost:5173', // Vite default port
             'https://yourusername.github.io' // Replace with your exact GitHub Pages URL
         ];
         
